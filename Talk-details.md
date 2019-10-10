@@ -72,7 +72,7 @@ Short brief about the anatomy of the request + Code ( Show part of the class in 
 * Necessity for Model warmup
 * Code + Demo for generating warmup files - Show difference between warmuped model's first request VS non-warmed up model
 
-## Monitoring using Grafana + Prometheus s(Pending)
+## Monitoring using Grafana + Prometheus(Pending)
 
 * Dumping of metrics
 * Prometheus and PromQL
